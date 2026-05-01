@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { basicDictionary, extendedDictionary } from "@/lib/training/dictionary";
 import { getGamePath, getNextGamePath } from "@/lib/training/gameOrder";
 import { computeMetrics } from "@/lib/training/metrics";
-import type { DifficultyLevel, GameType, TrainingSessionPayload, WordValidationResult } from "@/lib/training/types";
+import type { DifficultyLevel, GameType, WordValidationResult } from "@/lib/training/types";
 import { validateWord } from "@/lib/training/validation";
 import GameRecommendationCard from "@/components/training/GameRecommendationCard";
 
@@ -38,8 +38,6 @@ export default function TrainingGame({
   const [feedback, setFeedback] = useState<string>("Type a word and press Enter");
   const [status, setStatus] = useState<"accepted" | "rejected" | "needs_review">("needs_review");
   const difficulty: DifficultyLevel = "normal";
-  const [saving, setSaving] = useState(false);
-  const [savedId, setSavedId] = useState<string | null>(null);
 
   const previousWord = useMemo(() => {
     const chainEligible = entries.filter(
@@ -223,43 +221,6 @@ export default function TrainingGame({
     setInput("");
   };
 
-  const saveSession = async () => {
-    if (!startedAt || saving || entries.length === 0) {
-      return;
-    }
-
-    setSaving(true);
-
-    const payload: TrainingSessionPayload = {
-      gameType,
-      duration: durationMs,
-      words: entries,
-      config: {
-        requiredLetter: requiredLetter || "",
-        category: category || "",
-        startWord: startWord || "",
-        difficulty,
-      },
-      metrics: computeMetrics(entries)
-    };
-
-    try {
-      const res = await fetch("/api/training/sessions", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify(payload)
-      });
-      const data = (await res.json()) as { id?: string };
-      setSavedId(data.id || null);
-    } catch {
-      setSavedId(null);
-    } finally {
-      setSaving(false);
-    }
-  };
-
   const metrics = computeMetrics(entries);
   const seconds = Math.ceil(remainingMs / 1000);
 
@@ -385,13 +346,6 @@ export default function TrainingGame({
           <p>Duplicates: {metrics.duplicates}</p>
           <p>Avg response: {metrics.avgResponseTime} ms</p>
           {gameType === "word_chain" ? <p>Longest chain: {metrics.longestChain}</p> : null}
-        </div>
-
-        <div className="input-row" style={{ marginTop: "1rem" }}>
-          <button type="button" className="button" onClick={saveSession} disabled={saving || entries.length === 0}>
-            {saving ? "Saving..." : "Save Session"}
-          </button>
-          {savedId ? <span>Saved: {savedId}</span> : null}
         </div>
 
         <div className="log-list" aria-live="polite">
