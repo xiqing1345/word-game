@@ -1,0 +1,26 @@
+{
+  "animals": {
+    "label": "Animals",
+    "description": "Living creatures such as dog, cat, lion, eagle."
+  },
+  "foods": {
+    "label": "Foods",
+    "description": "Things people eat or drink, such as apple, bread, rice."
+  },
+  "colors": {
+    "label": "Colors",
+    "description": "Color words such as red, blue, yellow, green."
+  },
+  "body_parts": {
+    "label": "Body Parts",
+    "description": "Parts of the human body such as hand, eye, knee."
+  },
+  "furniture": {
+    "label": "Furniture",
+    "description": "Large household items such as chair, bed, desk."
+  },
+  "transportation": {
+    "label": "Transportation",
+    "description": "Ways of moving from one place to another, such as car, train, plane."
+  }
+}

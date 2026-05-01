@@ -1,0 +1,52 @@
+{
+  "animals": [
+    "ant","bat","bear","beaver","bee","bird","buffalo","butterfly","camel","cat",
+    "cheetah","chicken","crab","crane","crocodile","crow","deer","dog","dolphin",
+    "donkey","dove","dragonfly","duck","eagle","elephant","emu","fish","flamingo",
+    "fox","frog","gecko","giraffe","goat","gorilla","hamster","hawk","hedgehog",
+    "heron","hippo","horse","iguana","jaguar","jellyfish","kangaroo","koala","lamb",
+    "leopard","lion","lizard","lobster","mole","monkey","mosquito","moth","mouse",
+    "octopus","ostrich","otter","owl","panda","parrot","peacock","penguin","pig",
+    "pigeon","rabbit","rat","rhino","robin","salmon","seal","shark","sheep","slug",
+    "snail","snake","sparrow","spider","squirrel","stork","swan","tiger","toucan",
+    "tuna","turkey","turtle","vulture","walrus","whale","wolf","worm","zebra"
+  ],
+  "foods": [
+    "almond","apple","avocado","bacon","bagel","banana","barley","beans","beef",
+    "beet","blueberry","bread","broccoli","butter","cabbage","cake","carrot",
+    "cashew","celery","cheese","cherry","chicken","coconut","coffee","cookie",
+    "corn","crab","cream","cucumber","date","duck","egg","eggplant","fig","fish",
+    "flour","garlic","grape","ham","honey","jam","kiwi","lamb","lemon","lentil",
+    "lettuce","lime","lobster","mango","milk","muffin","mushroom","mustard",
+    "noodles","oats","oil","olive","onion","orange","pancake","pasta","peach",
+    "peanut","pear","peas","pepper","pie","pizza","plum","pork","potato",
+    "pumpkin","raspberry","rice","salad","salmon","salt","sausage","shrimp",
+    "soup","spinach","strawberry","sugar","tea","toast","tofu","tomato","tuna",
+    "turkey","vanilla","vinegar","waffle","walnut","wheat","yogurt","zucchini"
+  ],
+  "colors": [
+    "amber","beige","black","blue","brown","coral","cream","cyan","gold","gray",
+    "green","indigo","ivory","lavender","magenta","maroon","navy","olive","orange",
+    "peach","pink","purple","red","rose","ruby","silver","teal","turquoise",
+    "violet","white","yellow"
+  ],
+  "body_parts": [
+    "ankle","arm","back","bone","brain","cheek","chest","chin","ear","elbow",
+    "eye","finger","foot","forehead","hair","hand","head","heart","heel","hip",
+    "jaw","kidney","knee","leg","lip","liver","lung","mouth","muscle","nail",
+    "neck","nose","palm","rib","shoulder","skin","skull","spine","stomach",
+    "throat","thumb","toe","tongue","tooth","wrist"
+  ],
+  "furniture": [
+    "armchair","bed","bench","blanket","bookcase","bookshelf","cabinet","chair",
+    "chest","closet","curtain","cushion","desk","drawer","dresser","headboard",
+    "hutch","lamp","mattress","mirror","nightstand","ottoman","pillow","recliner",
+    "rug","shelf","sideboard","sofa","stool","table","vanity","wardrobe"
+  ],
+  "transportation": [
+    "ambulance","barge","bicycle","boat","bus","canoe","car","carriage","ferry",
+    "gondola","helicopter","jet","kayak","motorcycle","plane","raft","rickshaw",
+    "rocket","rowboat","sailboat","scooter","ship","skateboard","sled","sleigh",
+    "subway","taxi","tractor","train","tram","truck","van","wagon","yacht"
+  ]
+}

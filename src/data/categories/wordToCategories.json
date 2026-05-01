@@ -1,0 +1,964 @@
+{
+  "almond": [
+    "foods"
+  ],
+  "amber": [
+    "colors"
+  ],
+  "ambulance": [
+    "transportation"
+  ],
+  "ankle": [
+    "body_parts"
+  ],
+  "ant": [
+    "animals"
+  ],
+  "apple": [
+    "foods"
+  ],
+  "arm": [
+    "body_parts"
+  ],
+  "armchair": [
+    "furniture"
+  ],
+  "avocado": [
+    "foods"
+  ],
+  "back": [
+    "body_parts"
+  ],
+  "bacon": [
+    "foods"
+  ],
+  "bagel": [
+    "foods"
+  ],
+  "banana": [
+    "foods"
+  ],
+  "barge": [
+    "transportation"
+  ],
+  "barley": [
+    "foods"
+  ],
+  "bat": [
+    "animals"
+  ],
+  "beans": [
+    "foods"
+  ],
+  "bear": [
+    "animals"
+  ],
+  "beaver": [
+    "animals"
+  ],
+  "bed": [
+    "furniture"
+  ],
+  "bee": [
+    "animals"
+  ],
+  "beef": [
+    "foods"
+  ],
+  "beet": [
+    "foods"
+  ],
+  "beige": [
+    "colors"
+  ],
+  "bench": [
+    "furniture"
+  ],
+  "bicycle": [
+    "transportation"
+  ],
+  "bird": [
+    "animals"
+  ],
+  "black": [
+    "colors"
+  ],
+  "blanket": [
+    "furniture"
+  ],
+  "blue": [
+    "colors"
+  ],
+  "blueberry": [
+    "foods"
+  ],
+  "boat": [
+    "transportation"
+  ],
+  "bone": [
+    "body_parts"
+  ],
+  "bookcase": [
+    "furniture"
+  ],
+  "bookshelf": [
+    "furniture"
+  ],
+  "brain": [
+    "body_parts"
+  ],
+  "bread": [
+    "foods"
+  ],
+  "broccoli": [
+    "foods"
+  ],
+  "brown": [
+    "colors"
+  ],
+  "buffalo": [
+    "animals"
+  ],
+  "bus": [
+    "transportation"
+  ],
+  "butter": [
+    "foods"
+  ],
+  "butterfly": [
+    "animals"
+  ],
+  "cabbage": [
+    "foods"
+  ],
+  "cabinet": [
+    "furniture"
+  ],
+  "cake": [
+    "foods"
+  ],
+  "camel": [
+    "animals"
+  ],
+  "canoe": [
+    "transportation"
+  ],
+  "car": [
+    "transportation"
+  ],
+  "carriage": [
+    "transportation"
+  ],
+  "carrot": [
+    "foods"
+  ],
+  "cashew": [
+    "foods"
+  ],
+  "cat": [
+    "animals"
+  ],
+  "celery": [
+    "foods"
+  ],
+  "chair": [
+    "furniture"
+  ],
+  "cheek": [
+    "body_parts"
+  ],
+  "cheese": [
+    "foods"
+  ],
+  "cheetah": [
+    "animals"
+  ],
+  "cherry": [
+    "foods"
+  ],
+  "chest": [
+    "body_parts",
+    "furniture"
+  ],
+  "chicken": [
+    "animals",
+    "foods"
+  ],
+  "chin": [
+    "body_parts"
+  ],
+  "closet": [
+    "furniture"
+  ],
+  "coconut": [
+    "foods"
+  ],
+  "coffee": [
+    "foods"
+  ],
+  "cookie": [
+    "foods"
+  ],
+  "coral": [
+    "colors"
+  ],
+  "corn": [
+    "foods"
+  ],
+  "crab": [
+    "animals",
+    "foods"
+  ],
+  "crane": [
+    "animals"
+  ],
+  "cream": [
+    "foods",
+    "colors"
+  ],
+  "crocodile": [
+    "animals"
+  ],
+  "crow": [
+    "animals"
+  ],
+  "cucumber": [
+    "foods"
+  ],
+  "curtain": [
+    "furniture"
+  ],
+  "cushion": [
+    "furniture"
+  ],
+  "cyan": [
+    "colors"
+  ],
+  "date": [
+    "foods"
+  ],
+  "deer": [
+    "animals"
+  ],
+  "desk": [
+    "furniture"
+  ],
+  "dog": [
+    "animals"
+  ],
+  "dolphin": [
+    "animals"
+  ],
+  "donkey": [
+    "animals"
+  ],
+  "dove": [
+    "animals"
+  ],
+  "dragonfly": [
+    "animals"
+  ],
+  "drawer": [
+    "furniture"
+  ],
+  "dresser": [
+    "furniture"
+  ],
+  "duck": [
+    "animals",
+    "foods"
+  ],
+  "eagle": [
+    "animals"
+  ],
+  "ear": [
+    "body_parts"
+  ],
+  "egg": [
+    "foods"
+  ],
+  "eggplant": [
+    "foods"
+  ],
+  "elbow": [
+    "body_parts"
+  ],
+  "elephant": [
+    "animals"
+  ],
+  "emu": [
+    "animals"
+  ],
+  "eye": [
+    "body_parts"
+  ],
+  "ferry": [
+    "transportation"
+  ],
+  "fig": [
+    "foods"
+  ],
+  "finger": [
+    "body_parts"
+  ],
+  "fish": [
+    "animals",
+    "foods"
+  ],
+  "flamingo": [
+    "animals"
+  ],
+  "flour": [
+    "foods"
+  ],
+  "foot": [
+    "body_parts"
+  ],
+  "forehead": [
+    "body_parts"
+  ],
+  "fox": [
+    "animals"
+  ],
+  "frog": [
+    "animals"
+  ],
+  "garlic": [
+    "foods"
+  ],
+  "gecko": [
+    "animals"
+  ],
+  "giraffe": [
+    "animals"
+  ],
+  "goat": [
+    "animals"
+  ],
+  "gold": [
+    "colors"
+  ],
+  "gondola": [
+    "transportation"
+  ],
+  "gorilla": [
+    "animals"
+  ],
+  "grape": [
+    "foods"
+  ],
+  "gray": [
+    "colors"
+  ],
+  "green": [
+    "colors"
+  ],
+  "hair": [
+    "body_parts"
+  ],
+  "ham": [
+    "foods"
+  ],
+  "hamster": [
+    "animals"
+  ],
+  "hand": [
+    "body_parts"
+  ],
+  "hawk": [
+    "animals"
+  ],
+  "head": [
+    "body_parts"
+  ],
+  "headboard": [
+    "furniture"
+  ],
+  "heart": [
+    "body_parts"
+  ],
+  "hedgehog": [
+    "animals"
+  ],
+  "heel": [
+    "body_parts"
+  ],
+  "helicopter": [
+    "transportation"
+  ],
+  "heron": [
+    "animals"
+  ],
+  "hip": [
+    "body_parts"
+  ],
+  "hippo": [
+    "animals"
+  ],
+  "honey": [
+    "foods"
+  ],
+  "horse": [
+    "animals"
+  ],
+  "hutch": [
+    "furniture"
+  ],
+  "iguana": [
+    "animals"
+  ],
+  "indigo": [
+    "colors"
+  ],
+  "ivory": [
+    "colors"
+  ],
+  "jaguar": [
+    "animals"
+  ],
+  "jam": [
+    "foods"
+  ],
+  "jaw": [
+    "body_parts"
+  ],
+  "jellyfish": [
+    "animals"
+  ],
+  "jet": [
+    "transportation"
+  ],
+  "kangaroo": [
+    "animals"
+  ],
+  "kayak": [
+    "transportation"
+  ],
+  "kidney": [
+    "body_parts"
+  ],
+  "kiwi": [
+    "foods"
+  ],
+  "knee": [
+    "body_parts"
+  ],
+  "koala": [
+    "animals"
+  ],
+  "lamb": [
+    "animals",
+    "foods"
+  ],
+  "lamp": [
+    "furniture"
+  ],
+  "lavender": [
+    "colors"
+  ],
+  "leg": [
+    "body_parts"
+  ],
+  "lemon": [
+    "foods"
+  ],
+  "lentil": [
+    "foods"
+  ],
+  "leopard": [
+    "animals"
+  ],
+  "lettuce": [
+    "foods"
+  ],
+  "lime": [
+    "foods"
+  ],
+  "lion": [
+    "animals"
+  ],
+  "lip": [
+    "body_parts"
+  ],
+  "liver": [
+    "body_parts"
+  ],
+  "lizard": [
+    "animals"
+  ],
+  "lobster": [
+    "animals",
+    "foods"
+  ],
+  "lung": [
+    "body_parts"
+  ],
+  "magenta": [
+    "colors"
+  ],
+  "mango": [
+    "foods"
+  ],
+  "maroon": [
+    "colors"
+  ],
+  "mattress": [
+    "furniture"
+  ],
+  "milk": [
+    "foods"
+  ],
+  "mirror": [
+    "furniture"
+  ],
+  "mole": [
+    "animals"
+  ],
+  "monkey": [
+    "animals"
+  ],
+  "mosquito": [
+    "animals"
+  ],
+  "moth": [
+    "animals"
+  ],
+  "motorcycle": [
+    "transportation"
+  ],
+  "mouse": [
+    "animals"
+  ],
+  "mouth": [
+    "body_parts"
+  ],
+  "muffin": [
+    "foods"
+  ],
+  "muscle": [
+    "body_parts"
+  ],
+  "mushroom": [
+    "foods"
+  ],
+  "mustard": [
+    "foods"
+  ],
+  "nail": [
+    "body_parts"
+  ],
+  "navy": [
+    "colors"
+  ],
+  "neck": [
+    "body_parts"
+  ],
+  "nightstand": [
+    "furniture"
+  ],
+  "noodles": [
+    "foods"
+  ],
+  "nose": [
+    "body_parts"
+  ],
+  "oats": [
+    "foods"
+  ],
+  "octopus": [
+    "animals"
+  ],
+  "oil": [
+    "foods"
+  ],
+  "olive": [
+    "foods",
+    "colors"
+  ],
+  "onion": [
+    "foods"
+  ],
+  "orange": [
+    "foods",
+    "colors"
+  ],
+  "ostrich": [
+    "animals"
+  ],
+  "otter": [
+    "animals"
+  ],
+  "ottoman": [
+    "furniture"
+  ],
+  "owl": [
+    "animals"
+  ],
+  "palm": [
+    "body_parts"
+  ],
+  "pancake": [
+    "foods"
+  ],
+  "panda": [
+    "animals"
+  ],
+  "parrot": [
+    "animals"
+  ],
+  "pasta": [
+    "foods"
+  ],
+  "peach": [
+    "foods",
+    "colors"
+  ],
+  "peacock": [
+    "animals"
+  ],
+  "peanut": [
+    "foods"
+  ],
+  "pear": [
+    "foods"
+  ],
+  "peas": [
+    "foods"
+  ],
+  "penguin": [
+    "animals"
+  ],
+  "pepper": [
+    "foods"
+  ],
+  "pie": [
+    "foods"
+  ],
+  "pig": [
+    "animals"
+  ],
+  "pigeon": [
+    "animals"
+  ],
+  "pillow": [
+    "furniture"
+  ],
+  "pink": [
+    "colors"
+  ],
+  "pizza": [
+    "foods"
+  ],
+  "plane": [
+    "transportation"
+  ],
+  "plum": [
+    "foods"
+  ],
+  "pork": [
+    "foods"
+  ],
+  "potato": [
+    "foods"
+  ],
+  "pumpkin": [
+    "foods"
+  ],
+  "purple": [
+    "colors"
+  ],
+  "rabbit": [
+    "animals"
+  ],
+  "raft": [
+    "transportation"
+  ],
+  "raspberry": [
+    "foods"
+  ],
+  "rat": [
+    "animals"
+  ],
+  "recliner": [
+    "furniture"
+  ],
+  "red": [
+    "colors"
+  ],
+  "rhino": [
+    "animals"
+  ],
+  "rib": [
+    "body_parts"
+  ],
+  "rice": [
+    "foods"
+  ],
+  "rickshaw": [
+    "transportation"
+  ],
+  "robin": [
+    "animals"
+  ],
+  "rocket": [
+    "transportation"
+  ],
+  "rose": [
+    "colors"
+  ],
+  "rowboat": [
+    "transportation"
+  ],
+  "ruby": [
+    "colors"
+  ],
+  "rug": [
+    "furniture"
+  ],
+  "sailboat": [
+    "transportation"
+  ],
+  "salad": [
+    "foods"
+  ],
+  "salmon": [
+    "animals",
+    "foods"
+  ],
+  "salt": [
+    "foods"
+  ],
+  "sausage": [
+    "foods"
+  ],
+  "scooter": [
+    "transportation"
+  ],
+  "seal": [
+    "animals"
+  ],
+  "shark": [
+    "animals"
+  ],
+  "sheep": [
+    "animals"
+  ],
+  "shelf": [
+    "furniture"
+  ],
+  "ship": [
+    "transportation"
+  ],
+  "shoulder": [
+    "body_parts"
+  ],
+  "shrimp": [
+    "foods"
+  ],
+  "sideboard": [
+    "furniture"
+  ],
+  "silver": [
+    "colors"
+  ],
+  "skateboard": [
+    "transportation"
+  ],
+  "skin": [
+    "body_parts"
+  ],
+  "skull": [
+    "body_parts"
+  ],
+  "sled": [
+    "transportation"
+  ],
+  "sleigh": [
+    "transportation"
+  ],
+  "slug": [
+    "animals"
+  ],
+  "snail": [
+    "animals"
+  ],
+  "snake": [
+    "animals"
+  ],
+  "sofa": [
+    "furniture"
+  ],
+  "soup": [
+    "foods"
+  ],
+  "sparrow": [
+    "animals"
+  ],
+  "spider": [
+    "animals"
+  ],
+  "spinach": [
+    "foods"
+  ],
+  "spine": [
+    "body_parts"
+  ],
+  "squirrel": [
+    "animals"
+  ],
+  "stomach": [
+    "body_parts"
+  ],
+  "stool": [
+    "furniture"
+  ],
+  "stork": [
+    "animals"
+  ],
+  "strawberry": [
+    "foods"
+  ],
+  "subway": [
+    "transportation"
+  ],
+  "sugar": [
+    "foods"
+  ],
+  "swan": [
+    "animals"
+  ],
+  "table": [
+    "furniture"
+  ],
+  "taxi": [
+    "transportation"
+  ],
+  "tea": [
+    "foods"
+  ],
+  "teal": [
+    "colors"
+  ],
+  "throat": [
+    "body_parts"
+  ],
+  "thumb": [
+    "body_parts"
+  ],
+  "tiger": [
+    "animals"
+  ],
+  "toast": [
+    "foods"
+  ],
+  "toe": [
+    "body_parts"
+  ],
+  "tofu": [
+    "foods"
+  ],
+  "tomato": [
+    "foods"
+  ],
+  "tongue": [
+    "body_parts"
+  ],
+  "tooth": [
+    "body_parts"
+  ],
+  "toucan": [
+    "animals"
+  ],
+  "tractor": [
+    "transportation"
+  ],
+  "train": [
+    "transportation"
+  ],
+  "tram": [
+    "transportation"
+  ],
+  "truck": [
+    "transportation"
+  ],
+  "tuna": [
+    "animals",
+    "foods"
+  ],
+  "turkey": [
+    "animals",
+    "foods"
+  ],
+  "turquoise": [
+    "colors"
+  ],
+  "turtle": [
+    "animals"
+  ],
+  "van": [
+    "transportation"
+  ],
+  "vanilla": [
+    "foods"
+  ],
+  "vanity": [
+    "furniture"
+  ],
+  "vinegar": [
+    "foods"
+  ],
+  "violet": [
+    "colors"
+  ],
+  "vulture": [
+    "animals"
+  ],
+  "waffle": [
+    "foods"
+  ],
+  "wagon": [
+    "transportation"
+  ],
+  "walnut": [
+    "foods"
+  ],
+  "walrus": [
+    "animals"
+  ],
+  "wardrobe": [
+    "furniture"
+  ],
+  "whale": [
+    "animals"
+  ],
+  "wheat": [
+    "foods"
+  ],
+  "white": [
+    "colors"
+  ],
+  "wolf": [
+    "animals"
+  ],
+  "worm": [
+    "animals"
+  ],
+  "wrist": [
+    "body_parts"
+  ],
+  "yacht": [
+    "transportation"
+  ],
+  "yellow": [
+    "colors"
+  ],
+  "yogurt": [
+    "foods"
+  ],
+  "zebra": [
+    "animals"
+  ],
+  "zucchini": [
+    "foods"
+  ]
+}
