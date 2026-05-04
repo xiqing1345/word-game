@@ -228,7 +228,7 @@ export default function TrainingGame({
   const nextPath = getNextGamePath(gameType);
 
   const restartCurrentGame = () => {
-    router.push(`${currentPath}?r=${Date.now()}`);
+    window.location.assign(`${currentPath}?r=${Date.now()}`);
   };
 
   const goToNextGame = () => {

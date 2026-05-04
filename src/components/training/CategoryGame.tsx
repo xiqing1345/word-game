@@ -226,7 +226,7 @@ export default function CategoryGame({
   const seconds = Math.ceil(remainingMs / 1000);
 
   const restartCurrentGame = () => {
-    router.push(`${getGamePath("category")}?r=${Date.now()}`);
+    window.location.assign(`${getGamePath("category")}?r=${Date.now()}`);
   };
 
   const goToNextGame = () => {

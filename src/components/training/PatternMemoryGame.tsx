@@ -153,7 +153,7 @@ export default function PatternMemoryGame({ durationMs = 60000 }: { durationMs?:
     });
   };
 
-  const restart = () => router.push(`${getGamePath("pattern_memory")}?r=${Date.now()}`);
+  const restart = () => window.location.assign(`${getGamePath("pattern_memory")}?r=${Date.now()}`);
   const nextGame = () => router.push(getNextGamePath("pattern_memory"));
   const mainMenu = () => router.push("/");
 

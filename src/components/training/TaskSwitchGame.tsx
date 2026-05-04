@@ -136,7 +136,7 @@ export default function TaskSwitchGame({ durationMs = 60000 }: { durationMs?: nu
     });
   };
 
-  const restart = () => router.push(`${getGamePath("task_switch")}?r=${Date.now()}`);
+  const restart = () => window.location.assign(`${getGamePath("task_switch")}?r=${Date.now()}`);
   const nextGame = () => router.push(getNextGamePath("task_switch"));
   const mainMenu = () => router.push("/");
 

@@ -206,7 +206,7 @@ export default function DelayedRecognitionMemoryGame({ durationMs = 60000 }: { d
     });
   };
 
-  const restart = () => router.push(`${getGamePath("delayed_recognition_memory")}?r=${Date.now()}`);
+  const restart = () => window.location.assign(`${getGamePath("delayed_recognition_memory")}?r=${Date.now()}`);
   const nextGame = () => router.push(getNextGamePath("delayed_recognition_memory"));
   const mainMenu = () => router.push("/");
 

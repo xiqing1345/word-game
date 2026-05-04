@@ -134,7 +134,7 @@ export default function SingleStepClassificationGame({ durationMs = 60000 }: { d
     });
   };
 
-  const restart = () => router.push(`${getGamePath("single_step_classification")}?r=${Date.now()}`);
+  const restart = () => window.location.assign(`${getGamePath("single_step_classification")}?r=${Date.now()}`);
   const nextGame = () => router.push(getNextGamePath("single_step_classification"));
   const mainMenu = () => router.push("/");
 

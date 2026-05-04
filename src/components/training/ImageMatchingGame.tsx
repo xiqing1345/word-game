@@ -129,7 +129,7 @@ export default function ImageMatchingGame({ durationMs = 60000 }: { durationMs?:
     });
   };
 
-  const restart = () => router.push(`${getGamePath("image_matching")}?r=${Date.now()}`);
+  const restart = () => window.location.assign(`${getGamePath("image_matching")}?r=${Date.now()}`);
   const nextGame = () => router.push(getNextGamePath("image_matching"));
   const mainMenu = () => router.push("/");
 
